@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Инструкция по сбросу счетчика памперса — PrintRestart</title>
+    <meta name="description" content="Пошаговая инструкция по использованию программы PrintRestart для сброса счётчиков отработанных чернил на принтерах Epson." />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+    <!-- Подключаем ваш основной CSS -->
+    <link rel="stylesheet" href="../css/styles.css" />
+    
+    <!-- Дополнительный CSS только для инструкции (максимальная специфичность) -->
+    <style>
+        
+    </style>
+</head>
+<body>
+
+    <!-- ===== НАВИГАЦИЯ ===== -->
+    <nav class="navbar" id="navbar">
+        <a href="/" class="logo">
+            <img src="../img/0logo.png" alt="PrintRestart" class="logo-img" />
+            PrintRestart
+        </a>
+        <div class="nav-links" id="navLinks">
+            <a href="/#features">Возможности</a>
+            <a href="https://printrestart.ru/instruction/">Инструкция</a>
+            <a href="/#pricing">Цены</a>
+            <a href="/#faq">FAQ</a>
+            <a href="/#download" class="nav-cta">Скачать</a>
+            
+            <div class="language-selector">
+                <button class="lang-btn" onclick="toggleLangMenu()">
+                    🌐 <span>Русский</span> ▾
+                </button>
+                <div class="lang-dropdown" id="langDropdown">
+                    <a href="/">🇷🇺 Русский</a>
+                    <a href="/en/">🇬🇧 English</a>
+                    <a href="/kz/">🇰🇿 Қазақша</a>
+                    <a href="/uz/">🇺🇿 O'zbekcha</a>
+                    <a href="/kg/">🇰🇬 Кыргызча</a>
+                    <a href="/es/">🇪🇸 Español</a>
+                    <a href="/de/">🇩🇪 Deutsch</a>
+                    <a href="/fr/">🇫🇷 Français</a>
+                    <a href="/pt/">🇵🇹 Português</a>
+                    <a href="/it/">🇮🇹 Italiano</a>
+                    <a href="/zh/">🇨🇳 中文</a>
+                    <a href="/ar/">🇸🇦 العربية</a>
+                </div>
+            </div>
+        </div>
+        <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
+
+    <!-- ===== INSTRUCTION PAGE ===== -->
+    <main class="instruction-page">
+
+        <!-- HEADER -->
+        <header class="instruction-header fade-in">
+            <div class="section-tag">📖 Пошаговое руководство</div>
+            <h1>Как сбросить счётчик памперса</h1>
+            <p class="section-desc">
+                От установки драйвера до полного обнуления — инструкция по сбросу памперса в программе PrintRestart на примере Epson XP342 
+            </p>
+        </header>
+
+        <!-- ШАГ 1 -->
+        <div class="step-card fade-in">
+            <div class="step-header">
+                <span class="step-number">1</span>
+                <span class="step-title">Скачиваем драйвер и устанавливаем</span>
+            </div>
+            <p class="step-desc">
+                Перед запуском программы установите свежий официальный драйвер печати для вашего принтера.
+                Скачайте его с <a href="https://www.epson.eu/en_EU/support" target="_blank">официального сайта Epson</a> (в поиск введите модель вашего принтера) и установите <b>(со встроенным в Windows драйвером сброс счетчика, к сожалению, часто не происходит)</b>.
+            </p>
+			<img class="step-image" 
+                 src="https://printrestart.ru/instruction/poisk_drivera.jpg" 
+                 alt="Поиск драйвера на официальном сайте Epson" />
+            <br>
+			<img class="step-image" 
+                 src="https://printrestart.ru/instruction/0_skachivaem_drayver_i_ustanavlivaem.jpg" 
+                 alt="Скачивание драйвера" />
+			
+        </div>
+        <!-- ШАГ 2 -->
+        <div class="step-card fade-in">
+            <div class="step-header">
+                <span class="step-number">2</span>
+                <span class="step-title">Скачиваем программу и устанавливаем</span>
+            </div>
+            <p class="step-desc">
+                 <a href="https://printrestart.ru/#download" target="_blank">Скачиваем программу PrintRestart.</a> Во время установки появится стандартное для программ прежупреждение: "Система Windows защитила ваш компьютер". Необходимо нажать кнопку Подробнее. Далее кнопка - Выполнить в любом случае. Устанавливаем программу Printrestart
+            </p>
+            <img class="step-image" 
+                 src="https://printrestart.ru/instruction/sistema_zaschitila.jpg" 
+                 alt="Система защитила Ваш компьютер" />
+        </div>		
+
+        <!-- ШАГ 3 -->
+        <div class="step-card fade-in">
+            <div class="step-header">
+                <span class="step-number">3</span>
+                <span class="step-title">Находим ярлык и запускаем программу</span>
+            </div>
+            <p class="step-desc">
+                Найдите на рабочем столе или в меню «Пуск» ярлык PrintRestart и запустите программу
+                
+            </p>
+            <img class="step-image" 
+                 src="https://printrestart.ru/instruction/1.nahodim_yarlyk_i_zapuskaem_programmu.jpg" 
+                 alt="Запуск программы" />
+        </div>
+
+        <!-- ШАГ 4 -->
+        <div class="step-card fade-in">
+            <div class="step-header">
+                <span class="step-number">4</span>
+                <span class="step-title">Выбираем принтер и подключаемся</span>
+            </div>
+            <p class="step-desc">
+                В главном окне программы выберите свою модель принтера из списка
+                (или нажмите <strong>«Обновить»</strong>, если принтер не отображается).
+                Подключите принтер через USB-кабель и нажмите <strong>«Подключиться»</strong>. Если программа зависла или появились ошибки - вытащите и вставьте usb кабель из компьютера и перезапустите программу
+            </p>
+            <img class="step-image" 
+                 src="https://printrestart.ru/instruction/1-2_vybiraem_printer_i_podklyuchaemsya.jpg" 
+                 alt="Выбор принтера" />
+        </div>
+
+        <!-- ШАГ 5 -->
+        <div class="step-card fade-in">
+            <div class="step-header">
+                <span class="step-number">5</span>
+                <span class="step-title">Нажимаем «Сбросить все счётчики»</span>
+            </div>
+            <p class="step-desc">
+                После успешного подключения нажмите кнопку <strong>«Сбросить все счётчики»</strong>.
+                
+            </p>
+            <img class="step-image" 
+                 src="https://printrestart.ru/instruction/3.nazhimaem_sbrosit_vse_schetchiki.jpg" 
+                 alt="Сброс счётчиков" />
+        </div>
+
+        <!-- ШАГ 6 -->
+        <div class="step-card fade-in">
+            <div class="step-header">
+                <span class="step-number">6</span>
+                <span class="step-title">Вводим DEMO25 и активируем</span>
+            </div>
+            <p class="step-desc">
+                В поле для ключа введите <strong>DEMO25</strong> (для пробной версии) или купленный ключ.
+                Нажмите <strong>«Активировать»</strong>. Если вы используете демо-ключ, счётчик сбросится до 75%.
+            </p>
+            <img class="step-image" 
+                 src="https://printrestart.ru/instruction/4.vvodim_demo25_i_aktivirovat.jpg" 
+                 alt="Ввод ключа" />
+        </div>
+
+        <!-- ШАГ 7 -->
+        <div class="step-card fade-in">
+            <div class="step-header">
+                <span class="step-number">7</span>
+                <span class="step-title">Отключаем принтер</span>
+            </div>
+            <p class="step-desc">
+                После завершения сброса выключите и снова включите принтер кнопкой питания — ошибка <strong>«Требуется обслуживание»</strong> должна исчезнуть.
+            </p>
+            <img class="step-image" 
+                 src="https://printrestart.ru/instruction/5.otklyuchaem_printer.jpg" 
+                 alt="Отключение принтера" />
+        </div>
+
+        <!-- ШАГ 8 -->
+        <div class="step-card fade-in">
+            <div class="step-header">
+                <span class="step-number">8</span>
+                <span class="step-title">Счётчик сброшен! ✅</span>
+            </div>
+            <p class="step-desc">
+                Готово! Ваш принтер снова работает. Если вы использовали платный ключ, счётчик обнулён до <strong>0%</strong>.
+                Если демо-ключ — до <strong>75%</strong> (хватит для теста). 
+            </p>
+            <img class="step-image" 
+                 src="https://printrestart.ru/instruction/6.schetchik_sbroshen.jpg" 
+                 alt="Счётчик сброшен" />
+        </div>
+		<p class="step-desc">При сбросе до 0% производитель Epson рекомендует заменить физический поглотитель чернил. Следуя этой рекомендации, чернила из принтера не попадут к вам на рабочее место. Успехов в печати!
+		</p>
+
+        <!-- BACK LINK -->
+        <a href="/" class="back-link">← Вернуться на главную</a>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="/" class="logo">
+                    <img src="../img/0logo.png" alt="PrintRestart" class="logo-img" />
+                    PrintRestart
+                </a>
+                <p>Программа для сброса счётчиков отработанных чернил на принтерах Epson.</p>
+				<p>
+                    <!-- Yandex.Metrika -->
+                    <a href="https://metrika.yandex.ru/stat/?id=109864369&amp;from=informer" target="_blank" rel="nofollow">
+                        <img src="https://informer.yandex.ru/informer/109864369/3_0_FFFFFFFF_EFEFEFFF_0_pageviews"
+                             style="width:88px; height:31px; border:0;"
+                             alt="Яндекс.Метрика"
+                             title="Яндекс.Метрика: данные за сегодня (просмотры, визиты и уникальные посетители)"
+                             class="ym-advanced-informer" data-cid="109864369" data-lang="ru" />
+                    </a>
+                    <script type="text/javascript">
+                        (function(m,e,t,r,i,k,a){
+                            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+                            m[i].l=1*new Date();
+                            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+                            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+                        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=109864369', 'ym');
+                        ym(109864369, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+                    </script>
+                    <noscript><div><img src="https://mc.yandex.ru/watch/109864369" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Продукт</h4>
+                <a href="/#features">Возможности</a>
+                <a href="https://printrestart.ru/instruction/">Инструкция</a>
+                <a href="/#pricing">Цены</a>
+                <a href="/#buy">Купить ключ</a>
+            </div>
+            <div class="footer-col">
+                <h4>Поддержка</h4>
+                <a href="mailto:support@printrestart.ru">support@printrestart.ru</a>
+                <a href="https://t.me/89955983013" target="_blank">Telegram</a>
+                <a href="https://wa.me/79955983013" target="_blank">WhatsApp</a>
+                <a href="/#faq">FAQ</a>
+                <a href="https://printrestart.ru/instruction/">Инструкция</a>
+                <a href="/#download">Скачать программу</a>
+            </div>
+            <div class="footer-col">
+                <h4>Юридическое</h4>
+                <a href="https://printrestart.ru/public-offer.html">Публичная оферта</a>
+                <a href="https://printrestart.ru/privacy-policy.html">Политика конфиденциальности</a>
+                <a href="https://printrestart.ru/disclaimer.html">Отказ от ответственности</a>
+                <p style="color: var(--text-muted); font-size: 0.75rem; margin-top: 12px; line-height: 1.4;">
+                    Режим НПД<br />Хаматов Альберт Азатович<br />ИНН 781698591304<br />Санкт-Петербург
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PrintRestart. Все права защищены.</p>
+            <p>Не аффилировано с Epson. Все торговые марки принадлежат их владельцам.</p>
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script>
+        // ===== MOBILE MENU =====
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // ===== LANGUAGE DROPDOWN =====
+        function toggleLangMenu() {
+            document.getElementById('langDropdown').classList.toggle('show');
+        }
+
+        document.addEventListener('click', function(event) {
+            const dropdown = document.getElementById('langDropdown');
+            const btn = document.querySelector('.lang-btn');
+            if (btn && !btn.contains(event.target) && dropdown && !dropdown.contains(event.target)) {
+                dropdown.classList.remove('show');
+            }
+        });
+
+        // ===== NAVBAR SCROLL =====
+        window.addEventListener('scroll', function() {
+            var navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ===== FADE IN ANIMATION =====
+        var observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(function(el) {
+            observer.observe(el);
+        });
+
+        // ===== SMOOTH SCROLL =====
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                var target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    document.getElementById('navLinks').classList.remove('active');
+                }
+            });
+        });
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZCTZ2DZQSJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-ZCTZ2DZQSJ');
+    </script>
+</body>
+</html>

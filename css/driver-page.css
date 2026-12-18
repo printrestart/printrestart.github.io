@@ -1,0 +1,421 @@
+/* ============================================================
+   DRIVER HELP PAGE — отдельные стили
+   Подключается только на driver-help.html
+   ============================================================ */
+
+/* ===== PAGE WRAPPER ===== */
+.driver-page {
+    padding: 120px 20px 80px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* ===== HEADER ===== */
+.driver-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.driver-header h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--text-primary);
+    margin-bottom: 20px;
+    line-height: 1.15;
+}
+
+.driver-header .section-desc {
+    max-width: 720px;
+    margin: 0 auto;
+    font-size: 1.08rem;
+    line-height: 1.7;
+}
+
+.driver-header .section-desc strong {
+    color: var(--accent);
+}
+
+/* ===== WARNING BLOCK ===== */
+.driver-warning {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-left: 4px solid var(--warning);
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 56px;
+}
+
+.driver-warning-icon {
+    font-size: 2rem;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.driver-warning-body h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #7c2d12;
+    margin-bottom: 8px;
+}
+
+.driver-warning-body p {
+    color: #78350f;
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.driver-warning-body strong {
+    color: #7c2d12;
+}
+
+/* ===== SECTION TITLES ===== */
+.driver-section-title {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    color: var(--text-primary);
+    text-align: center;
+    margin-bottom: 10px;
+    letter-spacing: -0.02em;
+}
+
+.driver-section-sub {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    margin-bottom: 32px;
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+/* ===== SYMPTOMS ===== */
+.driver-symptoms {
+    margin-bottom: 72px;
+}
+
+.symptom-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.symptom-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px 22px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.symptom-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--border-hover);
+}
+
+.symptom-icon {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.symptom-card h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.symptom-card p {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
+}
+
+/* ===== SOLUTION STEPS ===== */
+.driver-solution {
+    margin-bottom: 72px;
+}
+
+.driver-solution .step-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px 32px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.driver-solution .step-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+.driver-solution .step-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.driver-solution .step-number {
+    background: var(--accent);
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.driver-solution .step-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.driver-solution .step-desc {
+    color: var(--text-secondary);
+    font-size: 0.98rem;
+    line-height: 1.7;
+    padding-left: 56px;
+    margin: 0;
+}
+
+.driver-solution .step-desc strong {
+    color: var(--text-primary);
+}
+
+.driver-solution .step-desc code {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1px 8px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9em;
+    color: var(--accent-dark);
+}
+
+.step-desc-note {
+    margin-top: 12px !important;
+    font-size: 0.9rem !important;
+    color: var(--text-muted) !important;
+}
+
+/* ===== DOWNLOAD BOX ===== */
+.driver-download-box {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 18px;
+    padding: 20px 22px;
+    background: linear-gradient(180deg, #f0fdfa 0%, #ffffff 100%);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 14px;
+    flex-wrap: wrap;
+}
+
+.driver-download-icon {
+    font-size: 1.8rem;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.driver-download-text {
+    flex: 1;
+    min-width: 200px;
+}
+
+.driver-download-text strong {
+    display: block;
+    font-size: 0.98rem;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.driver-download-text p {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin: 0;
+}
+
+.driver-download-btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 12px 24px !important;
+    font-size: 0.9rem !important;
+}
+
+/* ===== WHY OFFICIAL DRIVER ===== */
+.driver-why {
+    margin-bottom: 56px;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-top: 8px;
+}
+
+.why-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 24px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--accent);
+}
+
+.why-icon {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.why-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.why-card p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* ===== CTA ===== */
+.driver-cta {
+    background: linear-gradient(135deg, rgba(13, 148, 136, 0.05), rgba(15, 118, 110, 0.05));
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 40px 32px;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.driver-cta h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+}
+
+.driver-cta p {
+    color: var(--text-secondary);
+    font-size: 0.98rem;
+    margin-bottom: 24px;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.driver-cta-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ===== BACK LINK ===== */
+.driver-back {
+    text-align: center;
+}
+
+.driver-back .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.driver-back .back-link:hover {
+    color: var(--accent-dark);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .driver-page {
+        padding: 100px 16px 60px;
+    }
+
+    .driver-warning {
+        flex-direction: column;
+        gap: 12px;
+        padding: 20px;
+    }
+
+    .driver-solution .step-card {
+        padding: 22px 20px;
+    }
+
+    .driver-solution .step-desc {
+        padding-left: 0;
+    }
+
+    .driver-download-box {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .driver-download-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .driver-cta {
+        padding: 32px 20px;
+    }
+
+    .driver-cta-actions {
+        flex-direction: column;
+    }
+
+    .driver-cta-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .driver-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .symptom-card {
+        padding: 20px 18px;
+    }
+
+    .why-card {
+        padding: 22px 18px;
+    }
+}

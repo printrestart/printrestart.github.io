@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Сброс счётчика памперса Epson: инструкции для всех моделей — PrintRestart</title>
+    <meta name="description" content="Подборка пошаговых руководств по обнулению счётчика отработанных чернил на принтерах Epson. Найдите свою модель и откройте нужную инструкцию." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="../../favicon.ico" />
+    <link rel="stylesheet" href="../../css/styles.css" />
+    <style>
+        /* Служебные стили для поиска и пустого состояния */
+        .hub-search {
+            width: 100%;
+            max-width: 460px;
+            padding: 14px 18px;
+            margin: 24px auto 0;
+            display: block;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--bg-card);
+            color: var(--text-primary);
+            font-size: 1rem;
+            font-family: inherit;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .hub-search:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 4px var(--accent-glow);
+        }
+
+        .hub-search::placeholder {
+            color: var(--text-muted);
+        }
+
+        .rs-empty {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            display: none;
+        }
+
+        .rs-empty.visible {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <a href="/" class="logo">
+            <img src="../../img/0logo.png" alt="PrintRestart" class="logo-img" />
+            PrintRestart
+        </a>
+        <div class="nav-links" id="navLinks">
+            <a href="/#features">Возможности</a>
+            <a href="/instruction/">Инструкция</a>
+            <a href="/instruction/models/">Модели</a>
+            <a href="/#pricing">Цены</a>
+            <a href="/#download" class="nav-cta">Скачать</a>
+        </div>
+        <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
+
+    <main class="instruction-page">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="/">Главная</a> /
+            <a href="/instruction/">Инструкция</a> /
+            <span>Модели</span>
+        </nav>
+
+        <header class="instruction-header fade-in">
+            <div class="section-tag">📚 Каталог моделей</div>
+            <h1>Сброс счётчика памперса на Epson: инструкции для всех моделей</h1>
+            <p class="section-desc">
+                Найдите свою модель принтера Epson и перейдите к пошаговому руководству по сбросу счётчика отработанных чернил. В инструкциях учтены особенности конкретных устройств.
+            </p>
+            <input
+                type="text"
+                class="hub-search"
+                id="modelSearch"
+                placeholder="🔍 Найдите модель (например, L3250)"
+                oninput="filterModels()"
+                autocomplete="off"
+            />
+        </header>
+
+        <!-- Навигация по сериям (чипсы) -->
+        <nav class="rs-nav" aria-label="Серии принтеров">
+            {{SERIES_NAV}}
+        </nav>
+
+        <!-- Аккордеон с сериями и списком моделей -->
+        <div class="rs-series-list">
+            {{MODELS_LIST}}
+        </div>
+
+        <div class="rs-empty" id="rsEmpty">
+            😔 По вашему запросу модель не найдена. Попробуйте изменить название или посмотрите <a href="/instruction/" style="color: var(--accent); font-weight: 600;">общую инструкцию</a>.
+        </div>
+
+        <a href="/instruction/" class="back-link">← К общей инструкции</a>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>© 2026 PrintRestart. Все права защищены.</p>
+            <p>Не аффилировано с Epson. Все торговые марки принадлежат их владельцам.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        function filterModels() {
+            var q = document.getElementById('modelSearch').value.toLowerCase().trim();
+            var anyVisible = false;
+
+            document.querySelectorAll('.rs-series').forEach(function(section) {
+                var visibleCount = 0;
+
+                section.querySelectorAll('.rs-models a').forEach(function(link) {
+                    var match = !q || link.textContent.toLowerCase().includes(q);
+                    link.style.display = match ? '' : 'none';
+                    if (match) visibleCount++;
+                });
+
+                section.style.display = (visibleCount > 0) ? '' : 'none';
+
+                if (q && visibleCount > 0) {
+                    var details = section.querySelector('details');
+                    if (details) details.open = true;
+                    anyVisible = true;
+                }
+
+                // При пустом поиске — сворачиваем обратно
+                if (!q) {
+                    var details = section.querySelector('details');
+                    if (details) details.open = false;
+                }
+            });
+
+            // Навигация по сериям при активном поиске не нужна
+            var nav = document.querySelector('.rs-nav');
+            if (nav) nav.style.display = q ? 'none' : '';
+
+            // Сообщение «ничего не найдено»
+            var empty = document.getElementById('rsEmpty');
+            if (empty) {
+                empty.classList.toggle('visible', Boolean(q) && !anyVisible);
+            }
+        }
+
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in').forEach(function(el) {
+            observer.observe(el);
+        });
+    </script>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115186042', 'ym');
+    ym(115186042, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115186042" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KHJ4D3CZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+</body>
+</html>

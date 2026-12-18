@@ -1,0 +1,10 @@
+# Сгенерированные страницы моделей — создаются генератором
+instruction/models/
+
+# Python
+__pycache__/
+*.pyc
+
+# ОС
+.DS_Store
+Thumbs.db
