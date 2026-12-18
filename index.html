@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PrintRestart — Сброс ошибки памперса Epson</title>
+    <meta name="description" content="PrintRestart — программа для сброса счётчиков отработанных чернил на принтерах Epson. Платный ключ 299 ₽. Работает на Windows 10/11." />
+    <meta name="keywords" content="сброс памперса Epson, сброс ошибки принтера, PrintRestart, reset Epson, сброс счетчика Epson" />
+    <meta name="referrer" content="no-referrer-when-downgrade" />
+
+<!-- Для доверия Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PrintRestart",
+  "version": "0.9",
+  "fileSize": "16.3MB",
+  "operatingSystem": "Windows 10/11"
+}
+</script>
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://printrestart.ru/" />
+    
+    <!-- hreflang for all languages -->
+    <link rel="alternate" hreflang="ru" href="https://printrestart.ru/" />
+    <link rel="alternate" hreflang="en" href="https://printrestart.ru/en/" />
+    <link rel="alternate" hreflang="es" href="https://printrestart.ru/es/" />
+    <link rel="alternate" hreflang="de" href="https://printrestart.ru/de/" />
+    <link rel="alternate" hreflang="fr" href="https://printrestart.ru/fr/" />
+    <link rel="alternate" hreflang="pt" href="https://printrestart.ru/pt/" />
+    <link rel="alternate" hreflang="it" href="https://printrestart.ru/it/" />
+    <link rel="alternate" hreflang="zh" href="https://printrestart.ru/zh/" />
+    <link rel="alternate" hreflang="ar" href="https://printrestart.ru/ar/" />
+    <link rel="alternate" hreflang="kk" href="https://printrestart.ru/kz/" />
+    <link rel="alternate" hreflang="uz" href="https://printrestart.ru/uz/" />
+    <link rel="alternate" hreflang="ky" href="https://printrestart.ru/kg/" />
+    <link rel="alternate" hreflang="x-default" href="https://printrestart.ru/" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <a href="/" class="logo">
+            <img src="img/0logo.png" alt="PrintRestart" class="logo-img" />
+            PrintRestart
+        </a>
+        <div class="nav-links" id="navLinks">
+            <a href="#features">Возможности</a>
+            <a href="https://printrestart.ru/instruction/">Инструкция</a>
+            <a href="#pricing">Цены</a>
+            <a href="#faq">FAQ</a>
+            <a href="#download" class="nav-cta">Скачать</a>
+            
+            <!-- Переключатель языков -->
+<div class="language-selector">
+    <button class="lang-btn" onclick="toggleLangMenu()">
+        🌐 <span>Language</span> ▾
+    </button>
+    <div class="lang-dropdown" id="langDropdown">
+        <a href="/">🇷🇺 Русский</a>
+        <a href="/en/">🇬🇧 English</a>
+        <a href="/kz/">🇰🇿 Қазақша</a>
+        <a href="/uz/">🇺🇿 O'zbekcha</a>
+        <a href="/kg/">🇰🇬 Кыргызча</a>
+        <a href="/es/">🇪🇸 Español</a>
+        <a href="/de/">🇩🇪 Deutsch</a>
+        <a href="/fr/">🇫🇷 Français</a>
+        <a href="/pt/">🇵🇹 Português</a>
+        <a href="/it/">🇮🇹 Italiano</a>
+        <a href="/zh/">🇨🇳 中文</a>
+        <a href="/ar/">🇸🇦 العربية</a>
+
+    </div>
+</div>
+        </div>
+        <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-grid"></div>
+        <div class="hero-content">
+            <div class="badge">
+                <span class="badge-dot"></span>
+                Работает на Windows 10/11
+            </div>
+            <h1>PrintRestart</h1>
+            <p class="hero-subtitle">
+                Мгновенный сброс счётчиков отработанных чернил. Не нужно везти принтер в сервис — сделайте всё за 5 минут дома. 
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-value">1400+</div>
+                    <div class="stat-label">
+                        <a href="https://printrestart.ru/models.html" target="_blank" rel="noopener"
+                           style="color: inherit; text-decoration: none; border-bottom: 1px dashed currentColor;">
+                            Моделей
+                        </a>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">5-10 мин</div>
+                    <div class="stat-label">занимает сброс ошибки</div>
+                </div>
+            </div>
+            <div class="cta-group">
+                <a href="#download" class="btn btn-secondary">
+                    Скачать PrintRestart
+                </a>
+                <a href="#pricing" class="btn btn-primary">
+                    🛒 Ключи к программе
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+        <div class="section-header fade-in">
+            <div class="section-tag">Возможности</div>
+            <h2 class="section-title">Почему PrintRestart?</h2>
+            <p class="section-desc">Профессиональный инструмент для сброса счётчиков отработанных чернил на принтерах Epson</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card fade-in">
+                <div class="feature-icon">⚡</div>
+                <h3 class="feature-title">Мгновенная активация</h3>
+                <p class="feature-desc">Ключ приходит сразу после оплаты. Активируйте его в программе и сбросьте счётчики за несколько секунд.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🖨️</div>
+                <h3 class="feature-title">1400+ моделей Epson</h3>
+                <p class="feature-desc">
+                    Поддерживаются все популярные модели: L-series, XP, WF, ET и многие другие.
+                    <br />
+                    <a href="https://printrestart.ru/models.html" target="_blank" rel="noopener"
+                       style="color: var(--accent); font-weight: 600;">📋 Полный список моделей →</a>
+                    <br />
+                    <a href="models-chip.html" style="color: var(--accent); font-weight: 600;">⚠️ Модели с чипом на памперсе →</a>
+                </p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🛡️</div>
+                <h3 class="feature-title">Безопасно и легально</h3>
+                <p class="feature-desc">Сброс через официальный сервисный протокол Epson. Не требует разборки принтера.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">💻</div>
+                <h3 class="feature-title">Windows 10/11</h3>
+                <p class="feature-desc">Современное приложение с удобным интерфейсом и автоматическим обновлением.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🎁</div>
+                <h3 class="feature-title">Пробный DEMO</h3>
+                <p class="feature-desc">Попробуйте бесплатно: DEMO25 сбрасывает до 75%.</p>
+            </div>
+			<div class="feature-card fade-in">
+            <div class="feature-icon">🔒</div>
+            <h3 class="feature-title">Без вирусов и взлома</h3>
+            <p class="feature-desc">Не нужно тратить время на поиск взломанных программ Adjustment с риском скачать вирус. Официальная лицензия — гарантия безопасности.</p>
+        </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works">
+        <div class="section-header fade-in">
+            <div class="section-tag">Процесс</div>
+            <h2 class="section-title">Как это работает</h2>
+            <p class="section-desc">Три простых шага от ошибки "Требуется обслуживание" до работающего принтера</p>
+        </div>
+        <div class="steps">
+            <div class="step fade-in">
+                <div class="step-number">1</div>
+                <h3 class="step-title">Скачайте программу</h3>
+                <p class="step-desc">Бесплатно скачайте PrintRestart с нашего сайта.</p>
+            </div>
+            <div class="step fade-in">
+                <div class="step-number">2</div>
+                <h3 class="step-title">Попробуйте</h3>
+                <p class="step-desc">Подключитесь к принтеру и попробуйте прочитать счетчики.</p>
+            </div>
+            <div class="step fade-in">
+                <div class="step-number">3</div>
+                <h3 class="step-title">Купите ключ</h3>
+                <p class="step-desc">Оплатите ключ на этой странице. Он придёт на email.</p>
+            </div>
+            <div class="step fade-in">
+                <div class="step-number">4</div>
+                <h3 class="step-title">Сбросьте счётчики до 0</h3>
+                <p class="step-desc">Подключите принтер по USB, введите ключ и нажмите «Сбросить».</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TOP-5 MODELS ===== -->
+    <section id="top-models">
+        <div class="section-header fade-in">
+            <div class="section-tag">Популярное</div>
+            <h2 class="section-title">Топ-5 сбрасываемых моделей Epson в 2026</h2>
+            <p class="section-desc">Чаще всего пользователи PrintRestart сбрасывают ошибку памперса на этих принтерах. Найдите свою модель и переходите к пошаговой инструкции по сбросу.</p>
+        </div>
+
+        <div class="top-models-grid">
+            <a href="https://printrestart.ru/instruction/models/epson-l3250"
+               class="top-model-card fade-in" rel="noopener">
+                <span class="top-model-rank">1</span>
+                <div class="top-model-icon">🖨️</div>
+                <h3 class="top-model-title">Epson L3250 Series</h3>
+                <p class="top-model-desc">Самое популярное МФУ с СНПЧ: дом, учёба и небольшой офис.</p>
+                <span class="top-model-link">Инструкция по сбросу →</span>
+            </a>
+
+            <a href="https://printrestart.ru/instruction/models/epson-l3150"
+               class="top-model-card fade-in" rel="noopener">
+                <span class="top-model-rank">2</span>
+                <div class="top-model-icon">🖨️</div>
+                <h3 class="top-model-title">Epson L3150 Series</h3>
+                <p class="top-model-desc">Беспроводное МФУ с СНПЧ — одна из самых массовых моделей Epson.</p>
+                <span class="top-model-link">Инструкция по сбросу →</span>
+            </a>
+
+            <a href="https://printrestart.ru/instruction/models/epson-l3210"
+               class="top-model-card fade-in" rel="noopener">
+                <span class="top-model-rank">3</span>
+                <div class="top-model-icon">🖨️</div>
+                <h3 class="top-model-title">Epson L3210 Series</h3>
+                <p class="top-model-desc">Компактное МФУ с СНПЧ для дома и повседневной печати.</p>
+                <span class="top-model-link">Инструкция по сбросу →</span>
+            </a>
+
+            <a href="https://printrestart.ru/instruction/models/epson-l120"
+               class="top-model-card fade-in" rel="noopener">
+                <span class="top-model-rank">4</span>
+                <div class="top-model-icon">🖨️</div>
+                <h3 class="top-model-title">Epson L120 Series</h3>
+                <p class="top-model-desc">Принтер с СНПЧ без сканера — популярный бюджетный вариант.</p>
+                <span class="top-model-link">Инструкция по сбросу →</span>
+            </a>
+
+            <a href="https://printrestart.ru/instruction/models/epson-l3260"
+               class="top-model-card fade-in" rel="noopener">
+                <span class="top-model-rank">5</span>
+                <div class="top-model-icon">🖨️</div>
+                <h3 class="top-model-title">Epson L3260 Series</h3>
+                <p class="top-model-desc">МФУ с СНПЧ и Wi-Fi Direct — частая модель в сервисе.</p>
+                <span class="top-model-link">Инструкция по сбросу →</span>
+            </a>
+        </div>
+
+        <div class="top-models-footer fade-in">
+            <a href="https://printrestart.ru/models.html" target="_blank" rel="noopener">
+                📋 Не нашли свою модель? Полный список 1400+ принтеров →
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== WARNING: CHIP MODELS ===== -->
+    <section id="chip-warning" style="padding-top: 20px;">
+        <div class="fade-in">
+            <div class="chip-warning-content">
+                <div class="chip-warning-icon">⚠️</div>
+                <div class="chip-warning-text">
+                    <h3>На части новых моделей Epson сброс через программу не сработает</h3>
+                    <p>
+                        Речь идёт о принтерах, где основной счётчик памперса защищён <strong>чипом на самом памперсе или обслуживаемом блоке</strong>.
+                        Обнулить такой счётчик по USB невозможно — потребуется замена чипа или замена памперса с чипом.
+                    </p>
+                </div>
+                <a href="models-chip.html" class="btn btn-secondary chip-warning-btn">
+                    Список моделей →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+        <div class="section-header fade-in">
+            <div class="section-tag">Тарифы</div>
+            <h2 class="section-title">
+                Выберите подходящий ключ
+
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card fade-in">
+                <div class="pricing-icon">🎁</div>
+                <h3 class="pricing-name">Пробный сброс</h3>
+                <p class="pricing-desc"></p>
+                <div class="pricing-price">0 ₽</div>
+                
+                <ul class="pricing-features">
+                    <li>Сброс с 100% до 75% (временное решение)</li>
+                    <li>1 раз на 1 принтер</li>
+                    <li>Мгновенная активация</li>
+                    <li>Для проверки работоспособности</li>
+                </ul>
+                <button onclick="openDemoModal()" class="btn btn-secondary" style="width: 100%; justify-content: center;">
+    🎁 Попробуйте бесплатно
+</button>
+            </div>
+            <div class="pricing-card popular fade-in">
+                <div class="pricing-icon">🔑</div>
+                <h3 class="pricing-name">Полный сброс</h3>
+                <div class="pricing-price">299 ₽</div>
+                <div class="pricing-old-price" style="color: #a0aec0;">рекомендованная цена: 599 ₽</div>
+
+                <ul class="pricing-features">
+                    <li>Сброс до 0% (полноценный)</li>
+                    <li>На 1 принтер</li>
+                    
+					<li>Гарантия возврата, если сброс не сработает</li>
+                </ul>
+                <a href="#buy" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                    Купить сейчас
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Section -->
+    <section class="digiseller-section" id="buy">
+        <div class="digiseller-container">
+            <div class="section-header fade-in">
+                <div class="section-tag">Покупка</div>
+                <h2 class="section-title">Купить ключ сброса</h2>
+                <p class="section-desc">Автоматическая доставка на email. Оплата картой, СБП или электронными кошельками.</p>
+            </div>
+            <div class="digiseller-card fade-in">
+                <div class="pricing-icon">🔐</div>
+                <h3 class="pricing-name">Лицензионный ключ PrintRestart</h3>
+                <p class="pricing-desc">Полный сброс счётчиков отработанных чернил для одного принтера.</p>
+                <div class="pricing-price">299 ₽</div>
+                <div class="pricing-old-price">Экономия на сервисном обслуживании — от 2000 ₽</div>
+
+                <form action="/robokassa/buy.php" method="POST" style="margin-top: 20px;" id="paymentForm" autocomplete="off">
+                    <div style="margin-bottom: 12px;">
+                        <label for="email" style="display: block; text-align: left; font-weight: 600; margin-bottom: 6px; color: var(--text-primary);">
+                            📧 Ваш Email для получения ключа
+                        </label>
+                        <input type="email" id="email" name="email"
+                               placeholder="example@mail.ru" required
+                               autocomplete="off"
+                               style="width: 100%; padding: 14px 18px; border-radius: 10px; border: 2px solid #e0e0e0; font-size: 16px; transition: border-color 0.3s; box-sizing: border-box;" />
+                    </div>
+                    <div style="margin-bottom: 16px;">
+                        <label for="email_confirm" style="display: block; text-align: left; font-weight: 600; margin-bottom: 6px; color: var(--text-primary);">
+                            🔄 Подтвердите Email
+                        </label>
+                        <input type="email" id="email_confirm" name="email_confirm"
+                               placeholder="Повторите email" required
+                               autocomplete="off"
+                               style="width: 100%; padding: 14px 18px; border-radius: 10px; border: 2px solid #e0e0e0; font-size: 16px; transition: border-color 0.3s; box-sizing: border-box;" />
+                        <div id="emailEmptyError" style="color: #d32f2f; font-size: 14px; margin-top: 6px; display: none;">
+                            ⚠️ Пожалуйста, заполните оба поля email
+                        </div>
+                        <div id="emailError" style="color: #d32f2f; font-size: 14px; margin-top: 6px; display: none;">
+                            ⚠️ Email адреса не совпадают
+                        </div>
+                        <div id="emailSuccess" style="color: #2d7b46; font-size: 14px; margin-top: 6px; display: none;">
+                            ✅ Email совпадает
+                        </div>
+                    </div>
+                    <button type="submit" id="submitBtn" class="btn btn-primary"
+                            style="width: 100%; justify-content: center; padding: 16px; font-size: 18px;">
+                        💳 Оплатить 299 ₽
+                    </button>
+                </form>
+                <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 20px;">
+                    🔒 Безопасная оплата через Robokassa. Ключ придёт на email сразу после оплаты.
+                </p>
+
+                                <!-- ===== Альтернативные способы оплаты ===== -->
+                <div style="margin-top: 24px; text-align: center;">
+
+                    <!-- Разделитель -->
+                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 20px;">
+                        <span style="flex: 1; height: 1px; background: var(--border);"></span>
+                        <span style="font-size: 0.72rem; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; white-space: nowrap;">
+                            Другие способы оплаты
+                        </span>
+                        <span style="flex: 1; height: 1px; background: var(--border);"></span>
+                    </div>
+					<!-- Оплата переводом через Digiseller -->
+<a href="https://digiseller.me/asp2/pay_wm.asp?id_d=5986712&amp;id_po=0&amp;cart_uid=&amp;ai=&amp;ain=&amp;curr=BNK&amp;lang=ru-RU&amp;digiuid=C08C17F6-3771-4FFE-8966-574FA8B33613&amp;failpage=https%3A%2F%2Fplati%2Emarket%2Fitm%2Fprintrestart%2Dkey%2Dwaste%2Dink%2Dpad%2Dreset%2F5986712&amp;_ow=1&amp;_ids_shop=0&amp;item_cnt=1&amp;promocode="
+   class="btn btn-primary"
+   style="width: 100%; justify-content: center; padding: 16px; font-size: 18px; background: linear-gradient(135deg, #4a6cf7, #6a3de8); box-shadow: 0 4px 20px rgba(74, 108, 247, 0.25);"
+   target="_blank"
+   rel="noopener">
+    🏦 Оплатить переводом
+</a>
+<p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 10px; line-height: 1.5;">
+    🏦 Оплата банковским переводом через защищённый платёжный сервис Digiseller.
+    <br />Доступны валюты: RUB, KZT, UZS и другие.
+</p>
+                    <!-- Оплата на Plati.market 
+                    <a href="https://plati.market/itm/printrestart-key-waste-ink-pad-reset/5986712"
+                       class="btn btn-primary"
+                       style="width: 100%; justify-content: center; padding: 16px; font-size: 18px; background: linear-gradient(135deg, #4a6cf7, #6a3de8); box-shadow: 0 4px 20px rgba(74, 108, 247, 0.25);"
+                       target="_blank"
+                       rel="noopener">
+                        🛒 Купить на Plati.market
+                    </a>
+                    <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 10px; line-height: 1.5;">
+                        🏦 Оплата картой, СБП, USDT, Bitcoin и другими способами через защищённый платёжный сервис.
+                        <br />Доступны валюты: RUB, USD, EUR, KZT и другие.
+                    </p>-->
+
+                    <!-- Оплата на Яндекс Маркет -->
+                    <a href="https://market.yandex.ru/card/kod-sbros-pampersa-printera-epson-litsenzionnyy-klyuch-printrestart/6242660779"
+                       class="btn btn-primary"
+                       style="width: 100%; justify-content: center; padding: 16px; font-size: 18px; margin-top: 20px; background: linear-gradient(135deg, #fc3f1d, #ff7a45); box-shadow: 0 4px 20px rgba(252, 63, 29, 0.25);"
+                       target="_blank"
+                       rel="noopener">
+                        🟡 Купить на Яндекс Маркете
+                    </a>
+                    <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 10px; line-height: 1.5;">
+                        📦 Оплата картой или Яндекс Сплитом. Ключ приходит в личный кабинет Маркета после оплаты.
+                    </p>
+                </div>
+				  <!-- ===== Сообщение о проблемах с оплатой ===== -->
+                <div class="payment-help fade-in">
+                    <div class="payment-help-icon">💬</div>
+                    <div class="payment-help-text">
+                        <strong>Не получается оплатить?</strong>
+                        <p>
+                            Свяжитесь с нами — поможем подобрать удобный способ оплаты, оформим ключ вручную
+                            или подскажем, что делать, если платёж не проходит.
+                        </p>
+                        <div class="payment-help-links">
+                            <a href="mailto:support@printrestart.ru">✉️ support@printrestart.ru</a>
+                            <a href="https://t.me/89955983013" target="_blank" rel="noopener">✈️ Telegram</a>
+                            <a href="https://wa.me/79955983013" target="_blank" rel="noopener">🟢 WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- ===== DOWNLOAD SECTION ===== -->
+    <!-- ============================================================ -->
+    <section id="download" style="padding: 80px 20px; max-width: 1200px; margin: 0 auto;">
+        <div class="section-header fade-in">
+            <div class="section-tag">Скачать</div>
+            <h2 class="section-title">Скачайте PrintRestart</h2>
+            <p class="section-desc">Последняя версия программы для сброса счётчиков отработанных чернил</p>
+        </div>
+        
+        <div class="download-card fade-in" style="
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 48px 40px;
+            text-align: center;
+            box-shadow: var(--shadow-lg);
+        ">
+            <!-- Иконка -->
+            <div style="
+                width: 80px;
+                height: 80px;
+                margin: 0 auto 20px;
+                background: linear-gradient(135deg, rgba(13, 148, 136, 0.08), rgba(15, 118, 110, 0.08));
+                border: 1px solid var(--border);
+                border-radius: 20px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 40px;
+            ">
+                ⬇️
+            </div>
+            
+            <!-- Название и версия -->
+            <h3 style="font-size: 1.5rem; font-weight: 700; color: var(--text-primary); margin-bottom: 4px;">
+                PrintRestart
+            </h3>
+            <div style="
+                display: inline-block;
+                padding: 4px 16px;
+                background: var(--accent-glow);
+                color: var(--accent);
+                border-radius: 100px;
+                font-weight: 600;
+                font-size: 0.85rem;
+                margin-bottom: 16px;
+                border: 1px solid rgba(13, 148, 136, 0.15);
+            ">
+                Версия 0.9
+            </div>
+            
+            <!-- Характеристики файла -->
+            <div style="
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr;
+                gap: 12px;
+                margin-bottom: 28px;
+                padding: 16px;
+                background: var(--bg);
+                border-radius: 12px;
+            ">
+                <div>
+                    <div style="font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Размер</div>
+                    <div style="font-weight: 600; color: var(--text-primary);">12,7 МБ</div>
+                </div>
+                <div>
+                    <div style="font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">ОС</div>
+                    <div style="font-weight: 600; color: var(--text-primary);">Windows 10/11</div>
+                </div>
+                <div>
+                    <div style="font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Формат</div>
+                    <div style="font-weight: 600; color: var(--text-primary);">.msi</div>
+                </div>
+            </div>
+            
+            <!-- Кнопка скачивания -->
+            <a href="https://printrestart.ru/printrestart/downloads/PrintRestart_Setup.msi" 
+               class="btn btn-primary" 
+               style="
+                   width: 100%; 
+                   justify-content: center; 
+                   padding: 18px;
+                   font-size: 1.1rem;
+               "
+               download>
+                ⬇️ Скачать PrintRestart 0.9
+            </a>
+            
+            <!-- Дополнительная информация -->
+            <p style="
+                color: var(--text-muted);
+                font-size: 0.8rem;
+                margin-top: 16px;
+                line-height: 1.5;
+            ">
+                📅 Обновлено: 23 ноября 2026 г.
+                <br />
+                <span id="fileHash" style="font-family: monospace; font-size: 0.7rem; opacity: 0.7;">
+                    SHA-256: 82a6daa6620100d19b282f194ef4c2ca59b6b68206679657e2ac078945ae395b
+                </span>
+            </p>
+            
+            <!-- Системные требования -->
+            <details style="
+                margin-top: 20px;
+                text-align: left;
+                font-size: 0.9rem;
+                color: var(--text-secondary);
+            ">
+                <summary style="
+                    font-weight: 600;
+                    cursor: pointer;
+                    color: var(--text-primary);
+                    padding: 8px 0;
+                ">
+                    📋 Системные требования
+                </summary>
+                <ul style="
+                    list-style: none;
+                    padding: 12px 0 0 0;
+                    margin: 0;
+                    line-height: 1.8;
+                ">
+                    <li>✅ <strong>ОС:</strong> Windows 10 (версия 1809+) или Windows 11</li>
+                    <li>✅ <strong>Процессор:</strong> 1 ГГц или выше</li>
+                    <li>✅ <strong>Оперативная память:</strong> 2 ГБ</li>
+                    <li>✅ <strong>Свободное место:</strong> 40 МБ</li>
+                    <li>✅ <strong>Подключение к интернету</strong> для активации</li>
+                    <li>✅ <strong>USB</strong>-подключение принтера</li>
+                </ul>
+            </details>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="section-header fade-in">
+            <div class="section-tag">FAQ</div>
+            <h2 class="section-title">Частые вопросы</h2>
+            <p class="section-desc">Ответы на самые популярные вопросы о ключах и программе</p>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item fade-in">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>На какие принтеры подходит ключ?</span>
+                    <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <p>Ключ подходит для всех принтеров Epson, поддерживаемых программой PrintRestart — <strong>более 1400 моделей</strong> серий L, XP, WF, ET, Stylus, Expression и других. <a href="https://printrestart.ru/models.html" target="_blank" rel="noopener">📋 Полный список поддерживаемых моделей →</a>. Перед покупкой скачайте бесплатную версию программы и проверьте, определяется ли ваш принтер.</p><p>На некоторых новых моделях Epson основной счётчик памперса защищён чипом на самом памперсе или обслуживаемом блоке. Программа не может сбросить такой счётчик по USB — потребуется <strong>замена чипа</strong> или <strong>замена памперса с чипом</strong>. Полный список моделей смотрите на отдельной странице: <a href="models-chip.html">Модели с чипом на памперсе</a>.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item fade-in">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Работает ли программа на Mac или старых Windows?</span>
+                    <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <p>Нет, к сожалению, программа работает только на Windows 10/11.</p>
+                </div>
+            </div>
+            <div class="faq-item fade-in">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Можно ли использовать ключ на нескольких принтерах?</span>
+                    <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <p>Нет, ключ привязывается к принтеру при первой активации. Это защита от перепродажи. Если у вас несколько принтеров — нужен отдельный ключ для каждого сброса.</p>
+                </div>
+            </div>
+            <div class="faq-item fade-in">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Что делать, если ключ не работает?</span>
+                    <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <p>Установите свежий драйвер печати с сайта Epson  <a href="https://printrestart.ru/instruction/">по инструкции</a>. Если сброс не срабатывает — проверьте, не установлен ли встроенный драйвер Windows: 
+<a href="driver-help.html">подробнее о проблеме с драйвером →</a> <br>Если есть возможность, попробуйте сброс на другом компьютере. Если не помогло, свяжитесь с нами через вкладку "Напишите нам" в окне программы с указанием ключа и модели принтера. Мы поможем разобраться в течение 24 часов. Если проблема не решается — вернём деньги. Гарантия действует 30 дней с момента покупки.</p>
+                </div>
+            </div>
+            <div class="faq-item fade-in">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Если письмо с ключом не пришло после оплаты?</span>
+                    <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <p>Проверьте папку <strong>Спам</strong> на своей почте. Если в течение 15 минут письмо не появилось — напишите в поддержку <a href="mailto:support@printrestart.ru">support@printrestart.ru</a>.</p>
+                </div>
+            </div>
+            <div class="faq-item fade-in">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Ошибка "Нет соединения с сервером лицензий"</span>
+                    <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <p>Часто эта ошибка возникает из-за работы антивируса или приложений для обхода блокировок в интернете. Попробуйте временно отключить работу таких программ. Также прочитайте эту информацию: <a href="https://printrestart.ru/certificate-help.html">Проверка подмены сертификата антивирусом</a>. Если это не помогло, свяжитесь с нами через вкладку <strong>"Напишите нам"</strong> в окне программы или <a href="mailto:support@printrestart.ru">support@printrestart.ru</a>.</p>
+                </div>
+            </div>
+            <div class="faq-item fade-in">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Какие условия возврата и гарантии?</span>
+                    <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <p>В соответствии со ст. 26.1 Закона «О защите прав потребителей», товар надлежащего качества, переданный в электронной форме (ключ), возврату не подлежит. Продавец предоставляет гарантию 30 дней с момента покупки: если ключ не работает на вашем принтере из-за технической ошибки — мы вернём деньги или заменим ключ. Если ваш принтер не поддерживается программой — возврат не осуществляется </p>
+                </div>
+            </div>
+            <div class="faq-item fade-in">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Нужен ли интернет для работы программы?</span>
+                    <svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <p>Да. Без интернета программа не будет работать</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="/" class="logo">
+                    <img src="img/0logo.png" alt="PrintRestart" class="logo-img" />
+                    PrintRestart
+                </a>
+                <p>Программа для сброса счётчиков отработанных чернил на принтерах Epson.</p>
+                <p>
+                    <!-- Yandex.Metrika -->
+                    <a href="https://metrika.yandex.ru/stat/?id=115186042&amp;from=informer" target="_blank" rel="nofollow">
+                        <img src="https://informer.yandex.ru/informer/115186042/3_0_FFFFFFFF_EFEFEFFF_0_pageviews"
+                             style="width:88px; height:31px; border:0;"
+                             alt="Яндекс.Метрика"
+                             title="Яндекс.Метрика: данные за сегодня (просмотры, визиты и уникальные посетители)" 
+                             class="ym-advanced-informer" data-cid="115186042" data-lang="ru" />
+                    </a>
+                    <script type="text/javascript">
+                        (function(m,e,t,r,i,k,a){
+                            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+                            m[i].l=1*new Date();
+                            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+                            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+                        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115186042', 'ym');
+                        ym(115186042, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+                    </script>
+                    <noscript><div><img src="https://mc.yandex.ru/watch/115186042" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Продукт</h4>
+                <a href="#features">Возможности</a>
+                <a href="https://printrestart.ru/instruction/">Инструкция</a>
+                <a href="#pricing">Цены</a>
+                <a href="#buy">Купить ключ</a>
+                <a href="https://printrestart.ru/models.html" target="_blank" rel="noopener">Все модели (1400+)</a>
+                <a href="models-chip.html">Модели с чипом</a>				
+            </div>
+            <div class="footer-col">
+                <h4>Поддержка</h4>
+                <a href="mailto:support@printrestart.ru">support@printrestart.ru</a>
+                <a href="https://t.me/89955983013" target="_blank">Telegram</a>
+                <a href="https://wa.me/79955983013" target="_blank">WhatsApp</a>
+                <a href="driver-help.html">Проблема с драйвером</a>
+                <a href="/#faq">FAQ</a>
+                <a href="/#download">Скачать программу</a>
+            </div>
+            <div class="footer-col">
+                <h4>Юридическое</h4>
+                <a href="public-offer.html">Публичная оферта</a>
+                <a href="privacy-policy.html">Политика конфиденциальности</a>
+                <a href="disclaimer.html">Отказ от ответственности</a>
+                <p style="color: var(--text-muted); font-size: 0.75rem; margin-top: 12px; line-height: 1.4;">
+                    Режим НПД<br />Хаматов Альберт Азатович<br />ИНН 781698591304<br />Санкт-Петербург
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PrintRestart. Все права защищены.</p>
+            <p>Не аффилировано с Epson. Все торговые марки принадлежат их владельцам.</p>
+        </div>
+    </footer>
+
+    <!--Модальное окно DEMO25 -->
+    <div class="modal-overlay" id="demoModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeDemoModal()">&times;</button>
+           
+            <p class="modal-desc">
+                Пробный сброс в программе PrintRestart.<br>
+            </p>
+            
+            <div class="modal-code-wrapper">
+                <div class="modal-code" id="demoCode">DEMO25</div>
+                <button class="modal-copy-btn" onclick="copyDemoCode()">
+                    📋 Копировать
+                </button>
+            </div>
+            <p>Пробный сброс необходимо производить по <a href="https://printrestart.ru/instruction/">Инструкции</a>
+            <div class="modal-info">
+                <div class="modal-info-item">
+                    <span class="modal-info-icon">✅</span>
+                    <span>1 раз на 1 принтер</span>
+                </div>
+                <div class="modal-info-item">
+                    <span class="modal-info-icon">🖨️</span>
+                    <span>Поддерживает 1400+ моделей Epson</span>
+                </div>
+                <div class="modal-info-item">
+                    <span class="modal-info-icon">💻</span>
+                    <span>Работает на Windows 10/11</span>
+                </div>
+                
+                <p class="modal-footer-text">Если демо-ключ не сработал, мы сбросим ошибку принтера до 0% бесплатно. Свяжитесь с нами через вкладку "Напишите нам" в окне программы или <a href="mailto:support@printrestart.ru">support@printrestart.ru</a></p>
+                
+            </div>
+            
+
+            
+        </div>
+    </div>
+
+    <script>
+    // ===== МОДАЛЬНОЕ ОКНО DEMO25 =====
+    function openDemoModal() {
+        document.getElementById('demoModal').classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeDemoModal() {
+        document.getElementById('demoModal').classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    // Закрытие по клику на фон
+    document.addEventListener('DOMContentLoaded', function() {
+        const modal = document.getElementById('demoModal');
+        if (modal) {
+            modal.addEventListener('click', function(e) {
+                if (e.target === this) {
+                    closeDemoModal();
+                }
+            });
+        }
+    });
+
+    // Закрытие по Escape
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            closeDemoModal();
+        }
+    });
+
+    // Копирование кода
+    function copyDemoCode() {
+        const codeElement = document.getElementById('demoCode');
+        const code = codeElement.textContent;
+        
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(() => {
+                showCopiedStatus();
+            }).catch(() => {
+                fallbackCopy(codeElement);
+            });
+        } else {
+            fallbackCopy(codeElement);
+        }
+    }
+
+    function showCopiedStatus() {
+        const btn = document.querySelector('.modal-copy-btn');
+        if (!btn) return;
+        const originalText = btn.textContent;
+        btn.textContent = '✅ Скопировано!';
+        btn.classList.add('copied');
+        
+        setTimeout(() => {
+            btn.textContent = originalText;
+            btn.classList.remove('copied');
+        }, 2000);
+    }
+
+    function fallbackCopy(codeElement) {
+        const range = document.createRange();
+        range.selectNode(codeElement);
+        window.getSelection().removeAllRanges();
+        window.getSelection().addRange(range);
+        document.execCommand('copy');
+        window.getSelection().removeAllRanges();
+        showCopiedStatus();
+    }
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KHJ4D3CZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+    
+    <script src="js/language.js"></script>
+    <script>
+        // Проверка совпадения email + валидация формы
+        document.addEventListener('DOMContentLoaded', function() {
+            const emailInput = document.getElementById('email');
+            const emailConfirmInput = document.getElementById('email_confirm');
+            const emailError = document.getElementById('emailError');
+            const emailEmptyError = document.getElementById('emailEmptyError');
+            const emailSuccess = document.getElementById('emailSuccess');
+
+            function validateEmail() {
+                const email = emailInput.value.trim();
+                const emailConfirm = emailConfirmInput.value.trim();
+
+                // По умолчанию всё скрыто
+                emailError.style.display = 'none';
+                emailSuccess.style.display = 'none';
+                emailEmptyError.style.display = 'none';
+
+                if (email === '' || emailConfirm === '') return;
+
+                if (email === emailConfirm) {
+                    emailSuccess.style.display = 'block';
+                } else {
+                    emailError.style.display = 'block';
+                }
+            }
+
+            emailInput.addEventListener('input', validateEmail);
+            emailConfirmInput.addEventListener('input', validateEmail);
+
+            document.getElementById('paymentForm').addEventListener('submit', function(e) {
+                const email = emailInput.value.trim();
+                const emailConfirm = emailConfirmInput.value.trim();
+
+                // Пустые поля
+                if (email === '' || emailConfirm === '') {
+                    e.preventDefault();
+                    emailEmptyError.style.display = 'block';
+                    emailError.style.display = 'none';
+                    emailSuccess.style.display = 'none';
+                    if (email === '') emailInput.focus();
+                    else emailConfirmInput.focus();
+                    return false;
+                }
+
+                // Не совпадают
+                if (email !== emailConfirm) {
+                    e.preventDefault();
+                    emailError.style.display = 'block';
+                    emailError.textContent = '⚠️ Email адреса не совпадают! Проверьте введённые данные.';
+                    emailSuccess.style.display = 'none';
+                    emailConfirmInput.focus();
+                    return false;
+                }
+
+                // Всё ок — форма уходит на /robokassa/buy.php
+            });
+
+            // Автоматический редирект на язык браузера
+            const currentPath = window.location.pathname;
+            // Если мы на главной странице (не в подпапке)
+            if (currentPath === '/' || currentPath === '') {
+                const userLang = detectUserLanguage();
+                if (userLang !== 'ru') {
+                    window.location.href = '/' + userLang + '/';
+                }
+            }
+        });
+
+        // Mobile menu
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // Language dropdown toggle
+        function toggleLangMenu() {
+            document.getElementById('langDropdown').classList.toggle('show');
+        }
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(event) {
+            const dropdown = document.getElementById('langDropdown');
+            const btn = document.querySelector('.lang-btn');
+            if (btn && !btn.contains(event.target) && dropdown && !dropdown.contains(event.target)) {
+                dropdown.classList.remove('show');
+            }
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            var navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // FAQ toggle
+        function toggleFaq(element) {
+            var item = element.parentElement;
+            var wasActive = item.classList.contains('active');
+
+            document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('active'); });
+
+            if (!wasActive) {
+                item.classList.add('active');
+            }
+        }
+
+        // Fade in animation on scroll
+        var observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(function(el) { observer.observe(el); });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                var target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    document.getElementById('navLinks').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
