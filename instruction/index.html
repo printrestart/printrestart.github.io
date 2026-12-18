@@ -3,20 +3,50 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Инструкция по сбросу счетчика памперса — PrintRestart</title>
-    <meta name="description" content="Пошаговая инструкция по использованию программы PrintRestart для сброса счётчиков отработанных чернил на принтерах Epson." />
-    
+    <title>Инструкция по сбросу счетчика памперса Epson — PrintRestart</title>
+    <meta name="description" content="Пошаговая инструкция по использованию программы PrintRestart для сброса счётчиков отработанных чернил на принтерах Epson. Подходит для всех поддерживаемых моделей." />
+
+    <!-- Canonical для github.io -->
+    <link rel="canonical" href="https://printrestart.github.io/instruction/" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
     <link rel="icon" type="image/x-icon" href="../favicon.ico" />
-    <!-- Подключаем ваш основной CSS -->
     <link rel="stylesheet" href="../css/styles.css" />
-    
-    <!-- Дополнительный CSS только для инструкции (максимальная специфичность) -->
-    <style>
-        
-    </style>
+
+    <!-- Schema.org: HowTo -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Как сбросить счётчик памперса на принтере Epson",
+      "description": "Пошаговая инструкция по сбросу счётчиков отработанных чернил в программе PrintRestart.",
+      "totalTime": "PT15M",
+      "tool": [{"@type": "HowToTool", "name": "PrintRestart"}],
+      "step": [
+        {"@type": "HowToStep", "text": "Скачайте и установите официальный драйвер Epson для вашей модели."},
+        {"@type": "HowToStep", "text": "Скачайте и установите программу PrintRestart."},
+        {"@type": "HowToStep", "text": "Запустите PrintRestart."},
+        {"@type": "HowToStep", "text": "Выберите модель принтера и подключитесь по USB."},
+        {"@type": "HowToStep", "text": "Нажмите «Сбросить все счётчики»."},
+        {"@type": "HowToStep", "text": "Введите DEMO25 или купленный ключ и активируйте."},
+        {"@type": "HowToStep", "text": "Выключите и включите принтер кнопкой питания."}
+      ]
+    }
+    </script>
+
+    <!-- Schema.org: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://printrestart.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Инструкция", "item": "https://printrestart.github.io/instruction/"}
+      ]
+    }
+    </script>
 </head>
 <body>
 
@@ -28,30 +58,11 @@
         </a>
         <div class="nav-links" id="navLinks">
             <a href="/#features">Возможности</a>
-            <a href="https://printrestart.ru/instruction/">Инструкция</a>
+            <a href="/instruction/">Инструкция</a>
+            <a href="/instruction/models/">Модели</a>
             <a href="/#pricing">Цены</a>
             <a href="/#faq">FAQ</a>
             <a href="/#download" class="nav-cta">Скачать</a>
-            
-            <div class="language-selector">
-                <button class="lang-btn" onclick="toggleLangMenu()">
-                    🌐 <span>Русский</span> ▾
-                </button>
-                <div class="lang-dropdown" id="langDropdown">
-                    <a href="/">🇷🇺 Русский</a>
-                    <a href="/en/">🇬🇧 English</a>
-                    <a href="/kz/">🇰🇿 Қазақша</a>
-                    <a href="/uz/">🇺🇿 O'zbekcha</a>
-                    <a href="/kg/">🇰🇬 Кыргызча</a>
-                    <a href="/es/">🇪🇸 Español</a>
-                    <a href="/de/">🇩🇪 Deutsch</a>
-                    <a href="/fr/">🇫🇷 Français</a>
-                    <a href="/pt/">🇵🇹 Português</a>
-                    <a href="/it/">🇮🇹 Italiano</a>
-                    <a href="/zh/">🇨🇳 中文</a>
-                    <a href="/ar/">🇸🇦 العربية</a>
-                </div>
-            </div>
         </div>
         <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
     </nav>
@@ -59,12 +70,23 @@
     <!-- ===== INSTRUCTION PAGE ===== -->
     <main class="instruction-page">
 
+        <!-- Хлебные крошки -->
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="/">Главная</a> /
+            <span>Инструкция</span>
+        </nav>
+
         <!-- HEADER -->
         <header class="instruction-header fade-in">
             <div class="section-tag">📖 Пошаговое руководство</div>
             <h1>Как сбросить счётчик памперса</h1>
             <p class="section-desc">
-                От установки драйвера до полного обнуления — инструкция по сбросу памперса в программе PrintRestart на примере Epson XP342 
+                От установки драйвера до полного обнуления — инструкция по сбросу памперса в программе PrintRestart
+                на примере Epson XP-342.
+            </p>
+            <p class="section-desc" style="margin-top: 12px;">
+                Нужна инструкция с учётом особенностей вашей модели?
+                <a href="/instruction/models/"><strong>Откройте каталог моделей →</strong></a>
             </p>
         </header>
 
@@ -76,17 +98,19 @@
             </div>
             <p class="step-desc">
                 Перед запуском программы установите свежий официальный драйвер печати для вашего принтера.
-                Скачайте его с <a href="https://www.epson.eu/en_EU/support" target="_blank">официального сайта Epson</a> (в поиск введите модель вашего принтера) и установите <b>(со встроенным в Windows драйвером сброс счетчика, к сожалению, часто не происходит)</b>.
+                Скачайте его с <a href="https://www.epson.eu/en_EU/support" target="_blank" rel="noopener">официального сайта Epson</a>
+                (в поиск введите модель вашего принтера) и установите
+                <b>(со встроенным в Windows драйвером сброс счетчика, к сожалению, часто не происходит)</b>.
             </p>
-			<img class="step-image" 
-                 src="https://printrestart.ru/instruction/poisk_drivera.jpg" 
+            <img class="step-image"
+                 src="https://printrestart.ru/instruction/poisk_drivera.jpg"
                  alt="Поиск драйвера на официальном сайте Epson" />
             <br>
-			<img class="step-image" 
-                 src="https://printrestart.ru/instruction/0_skachivaem_drayver_i_ustanavlivaem.jpg" 
+            <img class="step-image"
+                 src="https://printrestart.ru/instruction/0_skachivaem_drayver_i_ustanavlivaem.jpg"
                  alt="Скачивание драйвера" />
-			
         </div>
+
         <!-- ШАГ 2 -->
         <div class="step-card fade-in">
             <div class="step-header">
@@ -94,12 +118,14 @@
                 <span class="step-title">Скачиваем программу и устанавливаем</span>
             </div>
             <p class="step-desc">
-                 <a href="https://printrestart.ru/#download" target="_blank">Скачиваем программу PrintRestart.</a> Во время установки появится стандартное для программ прежупреждение: "Система Windows защитила ваш компьютер". Необходимо нажать кнопку Подробнее. Далее кнопка - Выполнить в любом случае. Устанавливаем программу Printrestart
+                <a href="/#download">Скачиваем программу PrintRestart.</a> Во время установки появится стандартное для программ предупреждение:
+                «Система Windows защитила ваш компьютер». Необходимо нажать кнопку «Подробнее». Далее кнопка — «Выполнить в любом случае».
+                Устанавливаем программу PrintRestart.
             </p>
-            <img class="step-image" 
-                 src="https://printrestart.ru/instruction/sistema_zaschitila.jpg" 
+            <img class="step-image"
+                 src="https://printrestart.ru/instruction/sistema_zaschitila.jpg"
                  alt="Система защитила Ваш компьютер" />
-        </div>		
+        </div>
 
         <!-- ШАГ 3 -->
         <div class="step-card fade-in">
@@ -108,11 +134,10 @@
                 <span class="step-title">Находим ярлык и запускаем программу</span>
             </div>
             <p class="step-desc">
-                Найдите на рабочем столе или в меню «Пуск» ярлык PrintRestart и запустите программу
-                
+                Найдите на рабочем столе или в меню «Пуск» ярлык PrintRestart и запустите программу.
             </p>
-            <img class="step-image" 
-                 src="https://printrestart.ru/instruction/1.nahodim_yarlyk_i_zapuskaem_programmu.jpg" 
+            <img class="step-image"
+                 src="https://printrestart.ru/instruction/1.nahodim_yarlyk_i_zapuskaem_programmu.jpg"
                  alt="Запуск программы" />
         </div>
 
@@ -125,10 +150,11 @@
             <p class="step-desc">
                 В главном окне программы выберите свою модель принтера из списка
                 (или нажмите <strong>«Обновить»</strong>, если принтер не отображается).
-                Подключите принтер через USB-кабель и нажмите <strong>«Подключиться»</strong>. Если программа зависла или появились ошибки - вытащите и вставьте usb кабель из компьютера и перезапустите программу
+                Подключите принтер через USB-кабель и нажмите <strong>«Подключиться»</strong>.
+                Если программа зависла или появились ошибки — вытащите и вставьте USB-кабель из компьютера и перезапустите программу.
             </p>
-            <img class="step-image" 
-                 src="https://printrestart.ru/instruction/1-2_vybiraem_printer_i_podklyuchaemsya.jpg" 
+            <img class="step-image"
+                 src="https://printrestart.ru/instruction/1-2_vybiraem_printer_i_podklyuchaemsya.jpg"
                  alt="Выбор принтера" />
         </div>
 
@@ -140,10 +166,9 @@
             </div>
             <p class="step-desc">
                 После успешного подключения нажмите кнопку <strong>«Сбросить все счётчики»</strong>.
-                
             </p>
-            <img class="step-image" 
-                 src="https://printrestart.ru/instruction/3.nazhimaem_sbrosit_vse_schetchiki.jpg" 
+            <img class="step-image"
+                 src="https://printrestart.ru/instruction/3.nazhimaem_sbrosit_vse_schetchiki.jpg"
                  alt="Сброс счётчиков" />
         </div>
 
@@ -157,8 +182,8 @@
                 В поле для ключа введите <strong>DEMO25</strong> (для пробной версии) или купленный ключ.
                 Нажмите <strong>«Активировать»</strong>. Если вы используете демо-ключ, счётчик сбросится до 75%.
             </p>
-            <img class="step-image" 
-                 src="https://printrestart.ru/instruction/4.vvodim_demo25_i_aktivirovat.jpg" 
+            <img class="step-image"
+                 src="https://printrestart.ru/instruction/4.vvodim_demo25_i_aktivirovat.jpg"
                  alt="Ввод ключа" />
         </div>
 
@@ -169,10 +194,11 @@
                 <span class="step-title">Отключаем принтер</span>
             </div>
             <p class="step-desc">
-                После завершения сброса выключите и снова включите принтер кнопкой питания — ошибка <strong>«Требуется обслуживание»</strong> должна исчезнуть.
+                После завершения сброса выключите и снова включите принтер кнопкой питания — ошибка
+                <strong>«Требуется обслуживание»</strong> должна исчезнуть.
             </p>
-            <img class="step-image" 
-                 src="https://printrestart.ru/instruction/5.otklyuchaem_printer.jpg" 
+            <img class="step-image"
+                 src="https://printrestart.ru/instruction/5.otklyuchaem_printer.jpg"
                  alt="Отключение принтера" />
         </div>
 
@@ -184,14 +210,31 @@
             </div>
             <p class="step-desc">
                 Готово! Ваш принтер снова работает. Если вы использовали платный ключ, счётчик обнулён до <strong>0%</strong>.
-                Если демо-ключ — до <strong>75%</strong> (хватит для теста). 
+                Если демо-ключ — до <strong>75%</strong> (хватит для теста).
             </p>
-            <img class="step-image" 
-                 src="https://printrestart.ru/instruction/6.schetchik_sbroshen.jpg" 
+            <img class="step-image"
+                 src="https://printrestart.ru/instruction/6.schetchik_sbroshen.jpg"
                  alt="Счётчик сброшен" />
         </div>
-		<p class="step-desc">При сбросе до 0% производитель Epson рекомендует заменить физический поглотитель чернил. Следуя этой рекомендации, чернила из принтера не попадут к вам на рабочее место. Успехов в печати!
-		</p>
+
+        <p class="step-desc">
+            При сбросе до 0% производитель Epson рекомендует заменить физический поглотитель чернил.
+            Следуя этой рекомендации, чернила из принтера не попадут к вам на рабочее место. Успехов в печати!
+        </p>
+
+        <!-- Блок перехода к моделям -->
+        <div class="step-card fade-in">
+            <div class="step-header">
+                <span class="step-number">🔎</span>
+                <span class="step-title">Инструкции по конкретным моделям</span>
+            </div>
+            <p class="step-desc">
+                Для популярных моделей Epson есть отдельные страницы с учётом их особенностей: какой драйвер скачать,
+                как выглядит ошибка памперса, что происходит после сброса и какие бывают проблемы.
+                <br /><br />
+                <a href="/instruction/models/"><strong>📋 Перейти в каталог моделей →</strong></a>
+            </p>
+        </div>
 
         <!-- BACK LINK -->
         <a href="/" class="back-link">← Вернуться на главную</a>
@@ -207,7 +250,7 @@
                     PrintRestart
                 </a>
                 <p>Программа для сброса счётчиков отработанных чернил на принтерах Epson.</p>
-				<p>
+                <p>
                     <!-- Yandex.Metrika -->
                     <a href="https://metrika.yandex.ru/stat/?id=109864369&amp;from=informer" target="_blank" rel="nofollow">
                         <img src="https://informer.yandex.ru/informer/109864369/3_0_FFFFFFFF_EFEFEFFF_0_pageviews"
@@ -231,24 +274,25 @@
             <div class="footer-col">
                 <h4>Продукт</h4>
                 <a href="/#features">Возможности</a>
-                <a href="https://printrestart.ru/instruction/">Инструкция</a>
+                <a href="/instruction/">Инструкция</a>
+                <a href="/instruction/models/">Инструкции по моделям</a>
                 <a href="/#pricing">Цены</a>
                 <a href="/#buy">Купить ключ</a>
             </div>
             <div class="footer-col">
                 <h4>Поддержка</h4>
                 <a href="mailto:support@printrestart.ru">support@printrestart.ru</a>
-                <a href="https://t.me/89955983013" target="_blank">Telegram</a>
-                <a href="https://wa.me/79955983013" target="_blank">WhatsApp</a>
+                <a href="https://t.me/89955983013" target="_blank" rel="noopener">Telegram</a>
+                <a href="https://wa.me/79955983013" target="_blank" rel="noopener">WhatsApp</a>
+                <a href="https://printrestart.ru/driver-help.html" target="_blank" rel="noopener">Проблема с драйвером</a>
                 <a href="/#faq">FAQ</a>
-                <a href="https://printrestart.ru/instruction/">Инструкция</a>
                 <a href="/#download">Скачать программу</a>
             </div>
             <div class="footer-col">
                 <h4>Юридическое</h4>
-                <a href="https://printrestart.ru/public-offer.html">Публичная оферта</a>
-                <a href="https://printrestart.ru/privacy-policy.html">Политика конфиденциальности</a>
-                <a href="https://printrestart.ru/disclaimer.html">Отказ от ответственности</a>
+                <a href="https://printrestart.ru/public-offer.html" target="_blank" rel="noopener">Публичная оферта</a>
+                <a href="https://printrestart.ru/privacy-policy.html" target="_blank" rel="noopener">Политика конфиденциальности</a>
+                <a href="https://printrestart.ru/disclaimer.html" target="_blank" rel="noopener">Отказ от ответственности</a>
                 <p style="color: var(--text-muted); font-size: 0.75rem; margin-top: 12px; line-height: 1.4;">
                     Режим НПД<br />Хаматов Альберт Азатович<br />ИНН 781698591304<br />Санкт-Петербург
                 </p>
@@ -266,19 +310,6 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
-        // ===== LANGUAGE DROPDOWN =====
-        function toggleLangMenu() {
-            document.getElementById('langDropdown').classList.toggle('show');
-        }
-
-        document.addEventListener('click', function(event) {
-            const dropdown = document.getElementById('langDropdown');
-            const btn = document.querySelector('.lang-btn');
-            if (btn && !btn.contains(event.target) && dropdown && !dropdown.contains(event.target)) {
-                dropdown.classList.remove('show');
-            }
-        });
 
         // ===== NAVBAR SCROLL =====
         window.addEventListener('scroll', function() {
@@ -312,8 +343,10 @@
         // ===== SMOOTH SCROLL =====
         document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
             anchor.addEventListener('click', function(e) {
+                var href = this.getAttribute('href');
+                if (href === '#' || !document.querySelector(href)) return;
                 e.preventDefault();
-                var target = document.querySelector(this.getAttribute('href'));
+                var target = document.querySelector(href);
                 if (target) {
                     target.scrollIntoView({
                         behavior: 'smooth',
@@ -324,13 +357,13 @@
             });
         });
     </script>
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZCTZ2DZQSJ"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-ZCTZ2DZQSJ');
     </script>
 </body>
